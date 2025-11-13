@@ -19,9 +19,10 @@ def puntos_mas_cercanos_fb(puntos):
 
     for p in puntos:
         for q in puntos:
-            it_dist = distancia(p, q)
-            if it_dist < par_actual.dist:
-                par_actual = ParSolucion(p, q, it_dist)
+            if p != q:
+                it_dist = distancia(p, q)
+                if it_dist < par_actual.dist:
+                    par_actual = ParSolucion(p, q, it_dist)
     
     return par_actual
 

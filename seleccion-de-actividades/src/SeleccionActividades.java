@@ -66,33 +66,4 @@ public class SeleccionActividades {
         }
         return solucion;
     }
-    
-    public static void main(String[] args) {
-        // Ejemplo de uso
-        Actividad[] actividades = {
-            new Actividad(1, 4, "A"),
-            new Actividad(3, 5, "B"),
-            new Actividad(0, 6, "C"),
-            new Actividad(5, 7, "D"),
-            new Actividad(8, 9, "E"),
-            new Actividad(5, 9, "F")
-        };
-        
-        System.out.println("Actividades originales:");
-        for(int i = 0; i < actividades.length; i++){
-            System.out.println(i + ": " + actividades[i].nombre + " [" + 
-                             actividades[i].inicio + ", " + actividades[i].fin + "]");
-        }
-        
-        boolean[] seleccionadas = seleccionActividades(actividades);
-        
-        System.out.println("\nActividades seleccionadas:");
-        for(int i = 0; i < seleccionadas.length; i++){
-            if(seleccionadas[i]){
-                System.out.println(i + ": " + actividades[i].nombre + " [" + 
-                                 actividades[i].inicio + ", " + actividades[i].fin + "]");
-            }
-        }
-    }
-
 }
